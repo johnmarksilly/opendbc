@@ -112,7 +112,7 @@ class CarStateExt(AdasDrvInterceptorCarState):
     if self.adas_drv_interceptor:
       self.update_adas_drv_interceptor(self.CP, self.CP_SP, can_parsers)
 
-    if self.CP.flags & HyundaiFlags.CANFD_ALT_BUTTONS and self.CP.flags & HyundaiFlags.CANFD_LKA_STEER_MSG:
+    if self.CP.flags & HyundaiFlags.CANFD_ALT_BUTTONS and (self.CP.flags & HyundaiFlags.CANFD_LKA_STEER_MSG or self.CP_SP.flags & HyundaiFlagsSP.CCNC):
       self.cruise_buttons_msg = copy.copy(cp.vl[self.cruise_btns_msg_canfd])
 
     ret_sp.speedLimit = self.update_speed_limit(cp, cp_cam) * speed_factor
