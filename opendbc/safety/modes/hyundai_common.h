@@ -18,6 +18,7 @@ enum {
   HYUNDAI_PARAM_SP_NON_SCC = 8,
   HYUNDAI_PARAM_SP_CCNC = 16,
   HYUNDAI_PARAM_SP_ADAS_DRV_INTERCEPTOR = 32,
+  HYUNDAI_PARAM_SP_CANFD_ALT_LIMITS = 64,
 };
 
 static void hyundai_common_init(uint16_t param) {
@@ -43,6 +44,7 @@ static void hyundai_common_init(uint16_t param) {
   safety_setup.hyundai_non_scc = GET_FLAG(safety_setup.current_safety_param_sp, HYUNDAI_PARAM_SP_NON_SCC);
   safety_setup.hyundai_ccnc = GET_FLAG(safety_setup.current_safety_param_sp, HYUNDAI_PARAM_SP_CCNC);
   safety_setup.hyundai_canfd_adas_drv_interceptor = GET_FLAG(safety_setup.current_safety_param_sp, HYUNDAI_PARAM_SP_ADAS_DRV_INTERCEPTOR);
+  safety_setup.hyundai_canfd_alt_limits = GET_FLAG(safety_setup.current_safety_param_sp, HYUNDAI_PARAM_SP_CANFD_ALT_LIMITS);
 
   safety.hyundai_last_button_interaction = HYUNDAI_PREV_BUTTON_SAMPLES;
 

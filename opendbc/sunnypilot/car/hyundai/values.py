@@ -16,6 +16,7 @@ class HyundaiSafetyFlagsSP:
   NON_SCC = 8
   CCNC = 16
   ADAS_DRV_ECU_INTERCEPTOR = 32
+  CANFD_ALT_LIMITS = 64
 
 
 class HyundaiFlagsSP(IntFlag):

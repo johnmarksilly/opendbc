@@ -202,6 +202,13 @@ class TestHyundaiCanfdLKASteeringAltEV(TestHyundaiCanfdBase):
   SCC_BUS = 1
   STEER_MSG = "LKAS_ALT"
   GAS_MSG = ("ACCELERATOR", "ACCELERATOR_PEDAL")
+class TestHyundaiCanfdLKASteeringAltLimits(TestHyundaiCanfdLKASteeringAltEV):
+
+  _safety_param_sp = HyundaiSafetyFlagsSP.CANFD_ALT_LIMITS
+
+  MAX_RATE_UP = 3
+  MAX_RATE_DOWN = 7
+  MAX_TORQUE_LOOKUP = [0], [384]
 class HyundaiCanfdLKASteeringAltButtonsMixin:
   packer: common.CANPackerSafety
   PT_BUS: int

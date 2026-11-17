@@ -426,6 +426,7 @@ typedef struct {
   bool hyundai_non_scc;
   bool hyundai_ccnc;
   bool hyundai_canfd_adas_drv_interceptor;
+  bool hyundai_canfd_alt_limits;
 
   bool subaru_stop_and_go;
 
